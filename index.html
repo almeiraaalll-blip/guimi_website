@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>untuk guimi 🤍</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="stars"></div>
+
+    <!-- pembuka -->
+
+    <section class="page active">
+
+        <div class="content">
+
+            <h1>halo sayanggg! 🤍</h1>
+
+            <p>
+                gw bikin sesuatu buat lo,mungkin ini ga terlalu berharga sih,biasa aja,cuma gw buatnya penuh effort kok,
+                gw buatnya bener" sambil mikirin komuk dan reaksi lo,wkwk,semoga lo suka ya,love you more sayang.
+            </p>
+
+            <button onclick="nextPage()">
+                lanjut
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- tentang guimi -->
+
+    <section class="page">
+
+        <div class="content">
+
+            <h2>tentang lo 🤍</h2>
+
+            <p>
+                lo tw? kadang gw mikir,ternyata punya ade kayak lo tuh salah satu hal yang bener" harus gw syukuri ya.
+                gw beneran berkali" bersyukur ke allah karena hadirnya lo,gw ngerasa bahagia banget dapet banyak kasih
+                sayang dari lo,walau kadang lo lumayan nyebelin sih,wleee,tapi tetep aja,ada banyak hal kecil dari lo
+                yang bikin hari" gw lebih baik dari sebelumnya,dari perhatian kecil dan rasa sayang yang berlimpah.
+                makasih banyak sayangg.
+            </p>
+
+            <button onclick="nextPage()">
+                lanjut
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- hal yang gw banggain -->
+
+    <section class="page">
+
+        <div class="content">
+
+            <h2>hal yang gw banggain 🤍</h2>
+
+            <p>
+                gw bangga banget sama lo,bukan karena lo terlihat sempurna di mata gw,tapi karena lo tetep jadi diri lo
+                sendiri di hadapan gw,gw bangga atas semua perjuangan dan usaha lo,gw tw secape apa lo dalam ngadepin
+                semua hal di hidup lo,tapi dari semua rasa cape itu,lo tetep jalan ngegandeng gw untuk terus maju.
+
+                makasih ya sayang dan gw harap lo terus berusaha untuk diri lo sendiri,jangan pernah ngerasa harus jadi
+                orang lain supaya diterima seseorang.
+            </p>
+
+            <button onclick="nextPage()">
+                lanjut
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- sebelum quiz -->
+
+    <section class="page">
+
+        <div class="content">
+
+            <p>
+                bentar,ada pertanyaan nih,mau jawab ga?
+            </p>
+
+            <div class="choice-buttons">
+
+                <button id="yesBtn" onclick="startQuiz()">
+                    iya
+                </button>
+
+                <button id="noBtn" onclick="shrinkNo()">
+                    engga
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- quiz -->
+
+    <section class="page">
+
+        <div class="content quiz-box">
+
+            <h2 id="questionNumber">
+                soal 1 dari 15
+            </h2>
+
+            <p id="questionText">
+                pertanyaan akan muncul di sini
+            </p>
+
+            <div id="answerBox"></div>
+
+            <button id="nextQuestion" onclick="nextQuestion()">
+                lanjut
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- hasil quiz -->
+
+    <section class="page">
+
+        <div class="content result-box">
+
+            <h1 id="resultTitle">
+                hasil
+            </h1>
+
+            <p id="resultText">
+                nilai kamu:
+            </p>
+
+            <button onclick="nextPage()">
+                lanjut
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- pesan rahasia -->
+
+    <section class="page">
+
+        <div class="content">
+
+            <h2>pesan rahasia 🤍</h2>
+
+            <p>
+                ada pesan rahasia nih,coba klik kalau penasaran.
+            </p>
+
+            <button onclick="secretMessage()">
+                klik
+            </button>
+
+            <p id="secretText"></p>
+
+            <button onclick="nextPage()">
+                lanjut
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- pesan dari gw bagian 1 -->
+
+    <section class="page">
+
+        <div class="content letter">
+
+            <h2>pesan penutup dari gw🤍</h2>
+
+            <p>
+                guimi,gw sebenernya bingung harus mulai dari mana,karena ada banyak hal yang pengen gw bilang ke lo,tapi
+                kadang susah banget buat keluar lewat kata kata,makasih ya,udah hadir di hidup gw,makasih karena tanpa
+                lo sadari,lo udah jadi salah satu alasan kenapa banyaknya hari di hidup gw terasa lebih ringan.
+            </p>
+
+            <button onclick="nextPage()">
+                lanjut
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- pesan dari gw bagian 2 -->
+
+    <section class="page">
+
+        <div class="content letter">
+
+
+            <p>
+                kadang gw mikir,lucu ya,dari banyaknya orang yang pernah datang dan pergi,ternyata salah satu orang
+                yang paling gw syukuri adalah ade gw sendiri,walau ga sedarah.
+                lo yang kadang ngeselin,lo yang kadang bikin gw kesel,tapi juga lo yang sering bikin gw ketawa dan
+                ngerasa kalau gw masih punya seseorang yang bisa gw sayang sebesar ini.
+            </p>
+
+            <button onclick="nextPage()">
+                lanjut
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- pesan dari gw bagian 3 -->
+
+    <section class="page">
+
+        <div class="content letter">
+
+
+            <p>
+                guimi,gw mau lo tau satu hal,gw sering banget bilang dan gw bakal terus bilang,kalo gw bangga sama lo.
+                bangga sama hal kecil yang mungkin atau bahkan ga lo sadari,bangga sama cara lo bertahan,bangga sama
+                usaha
+                lo,bangga sama diri lo yang terus mencoba walaupun kadang ngerasa cape.
+            </p>
+
+            <button onclick="nextPage()">
+                lanjut
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- pesan dari gw bagian 4 -->
+
+    <section class="page">
+
+        <div class="content letter">
+
+
+            <p>
+                gw tau hidup ga selalu gampang,ada banyak hal yang mungkin bikin kita lelah,ada banyak keadaan yang
+                kadang bikin kita pengen berhenti dan menyerah dan gw juga tau,mungkin gw ga selalu bisa ada di samping
+                lo setiap waktu,ada banyak hal di hidup gw yang kadang bikin gw harus ngebatesin diri,ada keadaan yang
+                mungkin bikin gw ga bisa selalu nemenin lo seperti yang gw mau.
+            </p>
+
+            <button onclick="nextPage()">
+                lanjut
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- pesan dari gw bagian 5 -->
+
+    <section class="page">
+
+        <div class="content letter">
+
+
+            <p>
+                tapi tolong inget satu hal ya,jarak,waktu,atau keadaan apapun itu ga akan pernah bikin rasa sayang gw ke
+                lo berkurang,meskipun gw ga selalu nunjukin,meskipun kadang gw sibuk dengan pikiran gw sendiri,meskipun
+                kadang gw cuma bisa diam.
+                tetep ada satu hal yang ga berubah,gw selalu berharap lo baik baik aja,gw selalu berharap lo bahagia,dan
+                gw selalu berharap lo bisa mencapai semua hal yang lo mau.
+            </p>
+
+            <button onclick="nextPage()">
+                lanjut
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- pesan dari gw bagian 6 -->
+
+    <section class="page">
+
+        <div class="content letter">
+
+
+            <p>
+                jadi kalau suatu hari lo ngerasa dunia terlalu berat,ingat kalau lo pernah jadi alasan seseorang merasa
+                bersyukur,lo ga harus jadi orang lain supaya pantes disayang,lo ga harus selalu sempurna supaya bisa
+                dibanggakan,cukup jadi ade gw yang gw kenal,yang lucu,yang kadang ngeselin,yang punya cara sendiri buat
+                bikin orang di sekitarnya bahagia.
+            </p>
+
+            <button onclick="nextPage()">
+                lanjut
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- pesan dari gw bagian 7 -->
+
+    <section class="page">
+
+        <div class="content letter">
+
+
+            <p>
+                dan kalau suatu hari nanti kita sama sama sibuk dengan kehidupan masing masing,jangan lupa ya,pernah ada
+                waktu dimana kita ketawa karena hal kecil,pernah ada waktu dimana cerita panjang kita terasa
+                sebentar,pernah ada waktu dimana kita saling nemenin tanpa perlu alasan.
+            </p>
+
+            <button onclick="nextPage()">
+                lanjut
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- pesan terakhir -->
+
+    <section class="page">
+
+        <div class="content letter">
+
+
+            <p>
+                terima kasih ya sayang,udah jadi ade gw,udah kasih gw banyak rasa bahagia,jalani pelan pelan
+                aja hidup ini ya,nikmatin apapun prosesnya dan jangan lupa,di sini selalu ada seseorang yang senang
+                ngeliat lo bahagia.
+            </p>
+
+            <p>
+                love you more 🤍
+            </p>
+
+            <button onclick="nextPage()">
+                lanjut
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- penutup -->
+
+    <section class="page">
+
+        <div class="content">
+
+            <h1>
+                selesai 🤍
+            </h1>
+
+            <p>
+                makasih udah baca sampai sini ya,semoga lo suka ya,walau ga seberapa.
+            </p>
+
+            <p>
+                gw kangennnnn,mw call,love you more 🤍
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
